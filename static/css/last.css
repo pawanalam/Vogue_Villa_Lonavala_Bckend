@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Amaranth:ital,wght@0,400;0,700;1,400;1,700&family=Handlee&family=Special+Elite&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Amaranth:ital,wght@0,400;0,700;1,400;1,700&family=Handlee&family=Madimi+One&family=Special+Elite&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.last-big-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8) url("locationback.jpg");
+    background-size: 100% 100%;
+    background-blend-mode: darken;
+}
+
+.last-conatiner { 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: transparent;
+    border-radius: 15px;
+    padding: 20px;   
+    margin: 10px;
+    backdrop-filter: blur(100px);
+    border: 1px solid rgba(255, 255, 255, 0.394);
+   
+}
+.last-conatiner h1{
+    font-family: "Amaranth", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+    font-size:35px;
+    color: goldenrod;
+}
+
+.last-img {
+    /* border: 2px solid red; */
+    width: 25%;
+    height: 25%;
+}
+.last-btn {
+    cursor: pointer;
+    color: #ffffff;
+    padding: 13px 30px;
+    border-radius: 5px;
+    background: linear-gradient(blue, aqua);
+    border: 0;
+    font-size: 16px;
+    margin: 9px;
+
+}
+
+.last-btn:hover{
+    color: black;
+    transform: scale(1.1);
+}
+.last-big-container strong{
+    font-family: "Madimi One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: red;
+}
+
